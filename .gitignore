@@ -1,0 +1,59 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# Backend - Go
+backend/vendor/
+backend/tmp/
+backend/main
+backend/*.exe
+backend/*.test
+backend/*.out
+
+# Frontend - Node.js
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+frontend/.env
+frontend/.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+
+# Build artifacts
+build/
+dist/
+
+# Database files
+data/mongodb/
+*.db
+*.sqlite
+
+# Backup files
+backups/*.tar.gz
+backups/*.zip
+backups/*.sql
+
+# Scripts output
+scripts/add-more-data.js
