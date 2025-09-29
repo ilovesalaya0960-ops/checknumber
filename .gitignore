@@ -56,4 +56,4 @@ backups/*.zip
 backups/*.sql
 
 # Scripts output
-scripts/add-more-data.js
+scripts/add-more-data.jsnode_modules/
